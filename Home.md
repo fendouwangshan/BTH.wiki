@@ -1,0 +1,1 @@
+Self-supervised Video Hashing via Bidirectional Transformers
